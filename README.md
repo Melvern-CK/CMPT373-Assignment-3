@@ -1,10 +1,10 @@
-# LogLens - find all your log problems fast
+# LogLens - count records in CSV logs
 
-LogLens is a command-line tool that counts records in a CSV log file. It is used for developers, IT staff, customers, and anybody who has a computer. You can count all records or filter them by log level. It reads the input files without modifying it. It processes the data locally and does not upload it.
+LogLens is a command-line tool that counts records in a CSV log file. It is intended for undergraduate computing students and new technical interns who understand basic CSV files and have used a terminal, but have not used LogLens. You can count all records or filter them by log level. It reads the input file without modifying it. It processes the data locally and does not upload it.
 
-## Requirements and things
+## Requirements
 
-You need Python 3.10 or newer. It works on Windows, Mac, and Linux. No third-party packages are required. LogLens only uses the Python standard library
+You need Python 3.10 or newer. No third-party packages are required. LogLens only uses the Python standard library
 
 ## Get started
 
@@ -51,10 +51,10 @@ python loglens.py --help
 The input must be a CSV file that has these column headers:
 
 ```text
-timestamp, level, message
+timestamp,level,message
 ```
 
-The header names must be either of the above exactly. An example file is available at `data/sample_logs.csv`.
+The file must contain all three column headers, spelled correctly as shown above. An example file is available at `data/sample_logs.csv`.
 
 ## Troubleshooting and support
 
